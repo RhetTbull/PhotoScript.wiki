@@ -1,25 +1,29 @@
 # Standard Suite Common classes and commands for all applications.
 
+**count** v : Return the number of elements of a particular class within an object.
 ```
-count v : Return the number of elements of a particular class within an object.
 count specifier : The objects to be counted.
 → integer : The count.
 ```
+
+**exists** v : Verify that an object exists.
 ```
-exists v : Verify that an object exists.
 exists any : The object(s) to check.
 → boolean : Did the object(s) exist?
 ```
+
+**open** v : Open a photo library
 ```
-open v : Open a photo library
 open file : The photo library to be opened.
 ```
+
+**quit** v : Quit the application.
 ```
-quit v : Quit the application.
 quit
 ```
+
+**application** n [see also Photos Suite] : The application's top-level scripting object.
 ```
-application n [see also Photos Suite] : The application's top-level scripting object.
 PROPERTIES
 name (text, r/o) : The name of the application.
 frontmost (boolean, r/o) : Is this the active application?
@@ -27,18 +31,20 @@ version (text, r/o) : The version number of the application.
 RESPONDS TO
 open, quit.
 ```
+
 # Photos Suite Classes and commands for Photos
 
+**import** v : Import files into the library
 ```
-import v : Import files into the library
 import list of file : The list of files to copy.
 [ into album] : The album to import into.
 [ skip check duplicates boolean] : Skip duplicate checking and import everything,
 defaults to false.
 → list of media item : The imported media items in an array
 ```
+
+***export*** v : Export media items to the specified location as files
 ```
-export v : Export media items to the specified location as files
 export list of media item : The list of media items to export.
 to file : The destination of the export.
 [ using originals boolean] : Export the original files if true, otherwise export
