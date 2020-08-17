@@ -81,8 +81,8 @@ to album : The album to add to.
 ```
 **start slideshow** _v_ : Display an ad-hoc slide show from a list of media items, an album,
 or a folder.
-**start slideshow
-using** list of media item : The media items to show.
+
+**start slideshow using** list of media item : The media items to show.
 
 **stop slideshow** _v_ : End the currently-playing slideshow.
 
@@ -116,8 +116,8 @@ results
 
 **search** _v_ : search for items matching the search string. Identical to entering search text
 in the Search field in Photos
-**search
-for** text : The text to search for
+
+**search for** text : The text to search for
 → list of media item : reference(s) to found media item(s)
 
 **application** _n_ [see also Standard Suite] : The top level scripting object for Photos.
