@@ -117,8 +117,10 @@ results
 **search** _v_ : search for items matching the search string. Identical to entering search text
 in the Search field in Photos
 
-**search for** text : The text to search for
+```
+search for text : The text to search for
 → list of media item : reference(s) to found media item(s)
+```
 
 **application** _n_ [see also Standard Suite] : The top level scripting object for Photos.
 
@@ -156,16 +158,17 @@ RESPONDS TO
 duplicate, spotlight.
 ```
 
-**container** _n_ : Base class for collections that contains other items, such as albums and
-folders
+**container** _n_ : Base class for collections that contains other items, such as albums and folders
+
+```
 ELEMENTS
 contained by application, folders.
 PROPERTIES
 **id** (text, r/o) : The unique ID of this container.
 **name** (text) : The name of this container.
 **parent** (folder, r/o) : This container's parent folder, if any.
-RESPONDS TO
-spotlight.
+RESPONDS TO spotlight.
+```
 
 **album** _n_ [inh. container] : An album. A container that holds media items
 
