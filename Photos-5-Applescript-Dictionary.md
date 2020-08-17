@@ -164,9 +164,9 @@ duplicate, spotlight.
 ELEMENTS
 contained by application, folders.
 PROPERTIES
-**id** (text, r/o) : The unique ID of this container.
-**name** (text) : The name of this container.
-**parent** (folder, r/o) : This container's parent folder, if any.
+id (text, r/o) : The unique ID of this container.
+name (text) : The name of this container.
+parent (folder, r/o) : This container's parent folder, if any.
 RESPONDS TO spotlight.
 ```
 
